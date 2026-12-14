@@ -23,6 +23,7 @@ This boilerplate uses the companion [`hello-pear-worker`][hello-pear-worker] as 
 - [Architecture](#architecture)
   - [Updates](#updates)
   - [Workers](#workers)
+- [CI builds](#ci-builds)
 - [Peer-to-Peer Deployments](#peer-to-peer-deployments)
 - [Installing Distributables](#installing-distributables)
 - [Scripts](#scripts)
@@ -106,6 +107,14 @@ npm run inline-worker
 ```
 
 Commit `workers/main.js`, `package.json`, and `package-lock.json` together. Users receive the committed worker and do not need to run this command. Remove the worker's source URL and version comment before editing it to preserve your changes on later updates.
+
+## CI builds
+
+Open **Actions → Build → Run workflow** in this repository. [`hello-pear-ci-build`](https://github.com/geordangesink/hello-pear-ci-build) builds the selected commit. Download the artifacts from the same run.
+
+Set `upgrade-key` to the public link from [`pear touch`](#create-an-upgrade-link). If left blank, the builder uses this repository’s `PEAR_BARE_UPGRADE_KEY` Actions variable, then the upgrade link in `package.json`.
+
+The run uploads unsigned x64 and arm64 binaries for Linux, macOS and Windows. Download `bare-by-arch` and extract `by-arch.tar.gz` for the deployment directory. For signed builds, use **Build Release** or [sign locally](#signing-standalones).
 
 ## Peer-to-Peer Deployments
 
