@@ -112,7 +112,7 @@ Commit `workers/main.js`, `package.json`, and `package-lock.json` together. User
 
 Open **Actions → Build → Run workflow** in this repository. [`hello-pear-ci-build`](https://github.com/geordangesink/hello-pear-ci-build) builds the selected commit. Download the artifacts from the same run.
 
-Set `upgrade-key` to the public link from [`pear touch`](#create-an-upgrade-link). If left blank, the builder uses this repository’s `PEAR_BARE_UPGRADE_KEY` Actions variable, then the upgrade link in `package.json`.
+Set `upgrade-key` to the public link from [`pear touch`](#create-an-upgrade-link). Leave it blank to use `upgrade` or `upgrade.dev` from `package.json`.
 
 The run uploads unsigned x64 and arm64 binaries for Linux, macOS and Windows. Download `bare-by-arch` and extract `by-arch.tar.gz` for the deployment directory. For signed builds, use **Build Release** or [sign locally](#signing-standalones).
 
