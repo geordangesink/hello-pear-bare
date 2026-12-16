@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   build:
-    uses: geordangesink/hello-pear-ci-build/.github/workflows/build-bare.yml@main
+    uses: geordangesink/hello-pear-ci-build/.github/workflows/build-headless.yml@main
     with:
       repository: ${{ github.repository }}
       ref: ${{ github.sha }}
