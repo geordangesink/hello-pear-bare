@@ -114,7 +114,7 @@ Open **Actions → Build → Run workflow** in this repository. [`hello-pear-ci-
 
 Set `upgrade-key` to the public link from [`pear touch`](#create-an-upgrade-link). Leave it blank to use `upgrade` or `upgrade.dev` from `package.json`.
 
-The run uploads unsigned x64 and arm64 binaries for Linux, macOS and Windows. Download `bare-by-arch` and extract `by-arch.tar.gz` for the deployment directory. For signed builds, use **Build Release** or [sign locally](#signing-standalones).
+The run uploads unsigned x64 and arm64 binaries for Linux, macOS and Windows. Download `<repository-name>-by-arch` and extract `by-arch.tar.gz` for the deployment directory. For signed builds, use **Build Release** or [sign locally](#signing-standalones).
 
 ## Peer-to-Peer Deployments
 
